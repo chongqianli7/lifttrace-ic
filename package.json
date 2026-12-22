@@ -1,0 +1,13 @@
+{
+  "name": "lifttrace-ic",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "python3 -m unittest discover -s tests",
+    "verify": "node verify.mjs"
+  },
+  "dependencies": {
+    "genlayer-js": "2.2.1",
+    "viem": "2.58.15"
+  }
+}
